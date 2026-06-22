@@ -41,6 +41,13 @@
     "⚖️ license": {
       "type": "string",
       "description": "The license of the project (📌 required)"
+    },
+    "📜 architecture": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "The architecture decision records (ADRs) of the project"
     }
   },
   "additionalProperties": false

@@ -21,3 +21,13 @@
 
 ## ⚙️ Setup
 * publish schema to GitHub Pages to make it available as remote schema: `https://willi84.github.io/project-tracking-record/project.schema.json` 
+
+## [1.0.2] - 2026-06-22
+Add ADR support to the schema and fix schema reference in `PROJECT.json` file to local schema.
+
+## ⭐ Properties
+* add new optional property `📜 architecture` to reference architecture decision records (ADRs) of the project
+* adding an ADR for this project
+
+## 🐛 fix
+* fix schema reference in `PROJECT.json` file to local schema because the changes to the master are not remote available yet.

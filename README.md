@@ -46,3 +46,9 @@ Apache License 2.0
   ![Screenshot of Trusted Domains](./docs/trusted_domain.png)
 
 6. Validate your `PROJECT.json` file against the schema to ensure it is correctly formatted and contains all required properties.
+
+## Credits
+* [publiccode.yml](https://yml.publiccode.tools/) - for the inspiration of to track projects by using a standardized file format
+* [opencode.de](https://opencode.de) - for using publiccode.yml as example for project tracking
+* [ruvnet](https://github.com/ruvnet) - for the idea to use ADRs to track the architecture decisions of a project.
+* [Glen Maddern](https://github.com/geelen) - for the idea of emoji usage ❤️
