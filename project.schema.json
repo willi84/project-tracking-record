@@ -1,0 +1,47 @@
+{
+  "type": "object",
+  "required": ["$schema", "🗂️ name", "🚦 status", "📄 id", "⚖️ license", "👩 author"],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "default": "./project.schema.json",
+      "description": "The JSON Schema version (📌 required)"
+    },
+    "🗂️ name": {
+      "type": "string",
+      "description": "The name of the project (📌 required)"
+    },
+    "🎯 goal": {
+      "type": "string",
+      "description": "The goal of the project"
+    },
+    "👩 author": {
+      "type": "string",
+      "description": "The author of the project (📌 required)"
+    },
+    "🚀 deployment": {
+      "type": "string",
+      "format": "uri",
+      "description": "The deployment URL of the project"
+    },
+    "🔖 version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$",
+      "description": "The version of the project"
+    },
+    "🚦 status": {
+      "enum": ["active", "beta", "deprecated"],
+        "description": "The status of the project"
+    },
+    "📄 id": {
+      "type": "string",
+      "pattern": "^\\w+\\-\\d+$",
+      "description": "The unique identifier of the project (📌 required)"
+    },
+    "⚖️ license": {
+      "type": "string",
+      "description": "The license of the project (📌 required)"
+    }
+  },
+  "additionalProperties": false
+}
