@@ -1,8 +1,8 @@
 {
-    "$schema": "./project.schema.json",
+    "$schema": "https://willi84.github.io/project-tracking-record/project.schema.json",
     "🗂️ name": "Project Tracking Record (MASTER)",
     "🎯 goal": "A simple way to provide meta-data for your project",
-    "🔖 version": "1.0.0",
+    "🔖 version": "1.0.1",
     "📄 id": "ROB-001",
     "⚖️ license": "Apache License 2.0",
     "👩 author": "Robert Willemelis",

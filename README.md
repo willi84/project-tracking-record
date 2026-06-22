@@ -26,3 +26,23 @@ Apache License 2.0
 }
 ```
 3. Optionally, you can add more properties to the `PROJECT.json` file as needed. For this check the [project.schema.json](./project.schema.json) file for all available properties and their descriptions.
+4. Add the `project.schema.json` file to the root of your project or reference it from a remote URL.
+    * local
+      ```json
+      {
+        "$schema": "./project.schema.json",
+      }
+      ```
+    * remote: 
+      ```json
+      {
+        "$schema": "https://willi84.github.io/project-tracking-record/project.schema.json",
+      }
+      ```
+
+5. [optional] Make sure your remote schema is trusted by the editor. For VSCode:
+  - Go To Quick Fixes (Ctrl + .) > configure trusted domains > add `https://willi84.github.io` as trusted domain or uri
+  - the result schould look like:
+  ![Screenshot of Trusted Domains](./docs/trusted_domain.png)
+
+6. Validate your `PROJECT.json` file against the schema to ensure it is correctly formatted and contains all required properties.
