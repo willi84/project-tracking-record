@@ -47,6 +47,9 @@ Apache License 2.0
 
 6. Validate your `PROJECT.json` file against the schema to ensure it is correctly formatted and contains all required properties.
 
+## Changelog
+See [CHANGELOG.md](./CHANGELOG.md) for a detailed list of changes and updates
+
 ## Credits
 * [publiccode.yml](https://yml.publiccode.tools/) - for the inspiration of to track projects by using a standardized file format
 * [opencode.de](https://opencode.de) - for using publiccode.yml as example for project tracking
